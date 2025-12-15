@@ -1,0 +1,14 @@
+[project]
+name = "board-tools"
+version = "0.1.0"
+description = "Tools for dealing with board files"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+package = true
